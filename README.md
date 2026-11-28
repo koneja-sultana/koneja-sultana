@@ -2,7 +2,7 @@
 
 Portfolio site: https://koneja-sultana.github.io (live dashboards)
 
-Data analyst in Bengaluru with 3+ years in risk and operations analytics. I write SQL, build dashboards in Excel, Power BI and Tableau, and use Python for analysis and statistics.
+Data analyst in Bengaluru with 3+ years in fraud, abuse prevention and operations analytics at Amazon. I write SQL, build dashboards in Excel, Power BI and Tableau, and use Python for analysis and statistics.
 
 **Tools:** SQL (Snowflake, DuckDB) · Excel · Power BI (DAX, Power Query) · Tableau · Python (pandas, scikit-learn, Plotly) · statistics
 
