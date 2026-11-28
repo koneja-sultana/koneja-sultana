@@ -1,6 +1,7 @@
 # Hi, I'm Koneja Sultana
 
 Portfolio site: https://koneja-sultana.github.io (live dashboards)
+LinkedIn: https://www.linkedin.com/in/koneja-sultana
 
 Data analyst in Bengaluru with 3+ years in fraud, abuse prevention and operations analytics at Amazon. I write SQL, build dashboards in Excel, Power BI and Tableau, and use Python for analysis and statistics.
 
@@ -31,4 +32,5 @@ Python ETL into a star schema, SQL KPIs and a dashboard on 180K order lines. Sec
 <a href="https://github.com/koneja-sultana/supply-chain-performance-dashboard"><img src="https://raw.githubusercontent.com/koneja-sultana/supply-chain-performance-dashboard/main/images/dashboard.png" width="600" alt="Supply chain dashboard"></a>
 
 ## Contact
+LinkedIn: https://www.linkedin.com/in/koneja-sultana
 Email: sultanakoneja@gmail.com
